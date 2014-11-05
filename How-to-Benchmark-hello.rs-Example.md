@@ -20,4 +20,4 @@ Requests/sec:  84312.70
 Transfer/sec:      6.19MB
 ```
 
-Now you can bask in the glory of 52K reqs/s
+Now you can bask in the glory of 84K reqs/s
