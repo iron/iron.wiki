@@ -22,7 +22,7 @@ Transfer/sec:      6.19MB
 
 Now you can bask in the glory of 84K reqs/s
 
-### Benchmark setup
+## Benchmark setup
 
 Above benchmark was performed on the following:
 
