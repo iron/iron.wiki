@@ -39,7 +39,7 @@ Above benchmark was performed on the following:
 * CPU: ???
 * Network Interface Controller: ???
 
-### Network Information
+#### Network Information
 
 Client and server were connected as follows:
 
