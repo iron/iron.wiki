@@ -28,16 +28,16 @@ Above benchmark was performed on the following:
 
 #### Client Hardware
 
-Number of client machines: ???
-OS: ???
-CPU: ???
-Network Interface Controller: ???
+* Number of client machines: ???
+* OS: ???
+* CPU: ???
+* Network Interface Controller: ???
 
 #### Server Hardware
 
-OS: ???
-CPU: ???
-Network Interface Controller: ???
+* OS: ???
+* CPU: ???
+* Network Interface Controller: ???
 
 ### Network Information
 
