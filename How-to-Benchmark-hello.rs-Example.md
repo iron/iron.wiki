@@ -21,3 +21,26 @@ Transfer/sec:      6.19MB
 ```
 
 Now you can bask in the glory of 84K reqs/s
+
+### Benchmark setup
+
+Above benchmark was performed on the following:
+
+#### Client Hardware
+
+Number of client machines: ???
+OS: ???
+CPU: ???
+Network Interface Controller: ???
+
+#### Server Hardware
+
+OS: ???
+CPU: ???
+Network Interface Controller: ???
+
+### Network Information
+
+Client and server were connected as follows:
+
+???
