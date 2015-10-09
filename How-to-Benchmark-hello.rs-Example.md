@@ -9,18 +9,19 @@ Assuming you are listening on localhost at port 3000,
 After 10 seconds, results will be presented to standard output
 
 ```
-Running 10s test @ http://127.0.0.1:3000/
+wrk -t12 -c900 -d10s http://localhost:3000
+Running 10s test @ http://localhost:3000
   12 threads and 900 connections
   Thread Stats   Avg      Stdev     Max   +/- Stdev
-    Latency     2.49ms    2.51ms   7.66ms   78.51%
-    Req/Sec     7.42k     4.22k   18.78k    60.69%
-  843121 requests in 10.00s, 61.91MB read
-  Socket errors: connect 0, read 885, write 0, timeout 1973
-Requests/sec:  84312.70
-Transfer/sec:      6.19MB
+    Latency    51.88ms   58.45ms 150.84ms   74.89%
+    Req/Sec     3.38k     2.82k   19.78k    81.47%
+  286421 requests in 10.02s, 31.14MB read
+  Socket errors: connect 661, read 187, write 0, timeout 3541
+Requests/sec:  28593.69
+Transfer/sec:      3.11MB
 ```
 
-Now you can bask in the glory of 84K reqs/s
+Now you can bask in the glory of 28.5K reqs/s
 
 ## Benchmark setup
 
@@ -28,16 +29,29 @@ Above benchmark was performed on the following:
 
 #### Client Hardware
 
-* Number of client machines: ???
-* OS: ???
-* CPU: ???
-* Network Interface Controller: ???
+      Model Name: MacBook Pro
+      Model Identifier: MacBookPro11,3
+      Processor Name: Intel Core i7
+      Processor Speed: 2.8 GHz
+      Number of Processors: 1
+      Total Number of Cores: 4
+      L2 Cache (per Core): 256 KB
+      L3 Cache: 6 MB
+      Memory: 16 GB
+
 
 #### Server Hardware
 
-* OS: ???
-* CPU: ???
-* Network Interface Controller: ???
+      Model Name: MacBook Pro
+      Model Identifier: MacBookPro11,3
+      Processor Name: Intel Core i7
+      Processor Speed: 2.8 GHz
+      Number of Processors: 1
+      Total Number of Cores: 4
+      L2 Cache (per Core): 256 KB
+      L3 Cache: 6 MB
+      Memory: 16 GB
+
 
 #### Network Information
 
