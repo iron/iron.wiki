@@ -22,9 +22,9 @@ Running 10s test @ http://localhost:3000/
      99%    1.16ms
   732018 requests in 10.10s, 79.58MB read
 Requests/sec:  72479.41
-Transfer/sec:      7.88MB```
-
-Now you can bask in the glory of 28.5K reqs/s
+Transfer/sec:      7.88MB
+```
+Now you can bask in the glory of 72.4K reqs/s
 
 ## Benchmark setup
 
